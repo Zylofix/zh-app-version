@@ -2,6 +2,7 @@
   "name": "zh-app-version",
   "private": true,
   "scripts": {
+    "build": "node --check server.js",
     "start": "node server.js"
   }
 }
