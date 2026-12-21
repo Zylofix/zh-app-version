@@ -4,7 +4,7 @@ const http = require("node:http");
 const BODY = JSON.stringify({
   status: 1,
   message: "Successful",
-  data: { setting: { value_key: "17", app_version_ios: "1.6" } },
+  data: { setting: { value_key: "400", app_version_ios: "400" } },
 });
 
 http.createServer((req, res) => {
